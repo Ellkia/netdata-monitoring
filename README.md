@@ -1,6 +1,6 @@
 # Netdata Monitoring
 
-Project: https://roadmap.sh/projects/basic-monitoring
+Project: https://roadmap.sh/projects/simple-monitoring-dashboard
 
 ## Description
 Setting up a basic monitoring dashboard using Netdata on a Linux server (GCP, Ubuntu 22.04 LTS).
